@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מעיין שלום | בינה מלאכותית ככלי יומיומי</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Assistant', Arial, sans-serif;
+      direction: rtl;
+      background-color: #ffffff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0059b2, #00c4cc);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 4px solid #fff;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 10px 0;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+    header a {
+      background: #fff;
+      color: #0059b2;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #00c4cc;
+      color: #fff;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #0059b2;
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 2em;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      flex: 1 1 250px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card span {
+      font-size: 2em;
+      display: block;
+      margin-bottom: 10px;
+      color: #00c4cc;
+    }
+
+    .testimonials img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: block;
+      margin: 20px auto;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+
+    footer {
+      background: #0059b2;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+
+    @media(max-width:768px) {
+      header h1 {
+        font-size: 2em;
+      }
+      .cards {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <img src="profile.jpg" alt="תמונת פרופיל של מעיין שלום">
+    <h1>מעיין שלום</h1>
+    <p>מהנדסת תעשייה וניהול | הרצאות והדרכות על בינה מלאכותית</p>
+    <p><em>בינה מלאכותית ככלי יומיומי</em></p>
+    <a href="#contact">צרו קשר</a>
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>עליי</h2>
+    <p>
+      אני מעיין שלום, מהנדסת תעשייה וניהול (BSc, טכניון).
+      במהלך יותר מעשור עבדתי בתעשייה בתפקידי שיפור תהליכים, ניתוח נתונים והטמעת טכנולוגיות.
+      התחלתי כמהנדסת ארגון ושיטות בחברת החשמל, שם ייעצתי להנהלה בכירה,
+      ובהמשך הצטרפתי לחברה גלובלית כ-BI Developer ביחידת ה-AI והאנליטיקה.
+    </p>
+    <p>
+      שם פגשתי לראשונה את הכוח האמיתי של GPT — כלי ששינה את הדרך שבה עובדים עם דאטה.
+      גיליתי איך הוא מקצר תהליכים, עוזר לכתוב שאילתות מורכבות ולייעל עבודה יומיומית.
+    </p>
+    <p>
+      את הידע הזה אני מחברת לאהבה הגדולה שלי להדרכה.
+      עוד מהשירות הצבאי שלי כקצינה, שם הדרכתי והכשרתי חיילים,
+      גיליתי כמה אני נהנית ללמד ולהסביר.
+      היום אני מביאה את החיבור הזה להרצאות ולסדנאות,
+      ומלווה צוותים וארגונים בצעדים הראשונים לעבודה עם AI.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section>
+    <h2>מה אני מציעה</h2>
+    <div class="cards">
+      <div class="card">
+        <span>💡</span>
+        <h3>הרצאות על בינה מלאכותית</h3>
+        <p>איך להשתמש בכלים החדשים כדי להפוך את העבודה ליעילה, חכמה ומהירה.</p>
+      </div>
+      <div class="card">
+        <span>📊</span>
+        <h3>קורס ניתוח נתונים עם AI</h3>
+        <p>שילוב בין כלים קלאסיים לעולמות GPT ו-Copilot, ליצירת תובנות אמיתיות.</p>
+      </div>
+      <div class="card">
+        <span>👥</span>
+        <h3>סדנאות מותאמות לארגונים</h3>
+        <p>תרגול מעשי עם כלים שמתחברים ישירות ליום-יום של הצוות.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>מה אומרים אחרי הרצאה שלי</h2>
+    <img src="testimonials.jpg" alt="תגובות מהמשתתפים בהרצאות של מעיין שלום">
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>יצירת קשר</h2>
+    <p>רוצים להזמין הרצאה או לשמוע איך AI יכול לייעל את הארגון שלכם?</p>
+    <p>📧 <a href="mailto:yourmail@example.com">yourmail@example.com</a></p>
+    <p>📱 <a href="https://instagram.com/yourprofile" target="_blank">Instagram</a></p>
+    <p>💬 <a href="https://wa.me/972XXXXXXXXX" target="_blank">WhatsApp</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 מעיין שלום | בינה מלאכותית ככלי יומיומי
+  </footer>
+
+</body>
+</html>
